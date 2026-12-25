@@ -8,7 +8,7 @@
 ![المنصة](https://img.shields.io/badge/platform-Windows-0b6fc2?style=flat-square)
 ![السعر](https://img.shields.io/badge/price-free-2ea44f?style=flat-square)
 
-[**⬇️ تحميل التعريب v1.2**](https://github.com/yumorgan34-netizen/Dungeon-Clawler-Arabic/releases/latest) · [سجل الإصدارات](https://github.com/yumorgan34-netizen/Dungeon-Clawler-Arabic/releases) · [الإبلاغ عن مشكلة](https://github.com/yumorgan34-netizen/Dungeon-Clawler-Arabic/issues/new) · [ملاحظات الحقوق](NOTICE.md)
+[**⬇️ تحميل التعريب v1.3**](https://github.com/yumorgan34-netizen/Dungeon-Clawler-Arabic/releases/latest) · [سجل الإصدارات](https://github.com/yumorgan34-netizen/Dungeon-Clawler-Arabic/releases) · [الإبلاغ عن مشكلة](https://github.com/yumorgan34-netizen/Dungeon-Clawler-Arabic/issues/new) · [ملاحظات الحقوق](NOTICE.md)
 
 </div>
 
@@ -23,7 +23,7 @@
 | **اللعبة** | Dungeon Clawler |
 | **المعرّف على Steam** | [2356780](https://store.steampowered.com/app/2356780) |
 | **المنصة** | Steam · Epic Games — Windows |
-| **الإصدار** | v1.2 — 2026-12-25 |
+| **الإصدار** | v1.3 — 2026-12-25 |
 | **حجم الحزمة** | 41.5 م.ب لكل نسخة |
 | **صيغة التوزيع** | حزمة ZIP — برنامج تثبيت + ملفات ترجمة |
 
@@ -33,8 +33,8 @@
 
 | النسخة | الملف | البرنامج |
 |---|---|---|
-| **Steam** | `Dungeon_Clawler_Arabic_v1.2_Steam.zip` | `DungeonClawlerArabic.exe` |
-| **Epic Games** | `Dungeon_Clawler_Arabic_v1.2_Epic.zip` | `DungeonClawlerEpicArabic.exe` |
+| **Steam** | `Dungeon_Clawler_Arabic_v1.3_Steam.zip` | `DungeonClawlerArabic.exe` |
+| **Epic Games** | `Dungeon_Clawler_Arabic_v1.3_Epic.zip` | `DungeonClawlerEpicArabic.exe` |
 
 حزمة Epic Games تجد تثبيت اللعبة تلقائيًا وتضبط إعداد لغة اللعبة لتظهر النصوص العربية مباشرة. إن كانت لديك نسخة Steam فاستخدم حزمة Steam.
 
@@ -82,8 +82,8 @@ DungeonClawlerArabic.exe --uninstall --game "مسار مجلد اللعبة"
 ## التحقق من الحزمة
 
 ```bat
-certutil -hashfile Dungeon_Clawler_Arabic_v1.2_Steam.zip SHA256
-certutil -hashfile Dungeon_Clawler_Arabic_v1.2_Epic.zip SHA256
+certutil -hashfile Dungeon_Clawler_Arabic_v1.3_Steam.zip SHA256
+certutil -hashfile Dungeon_Clawler_Arabic_v1.3_Epic.zip SHA256
 ```
 
 البصمة الصحيحة موجودة في `SHA256SUMS.txt`.
@@ -102,6 +102,12 @@ certutil -hashfile Dungeon_Clawler_Arabic_v1.2_Epic.zip SHA256
 - صفحة التعريب لا تقدّم دعمًا لأي نسخة مقرصنة.
 
 ## سجل التغييرات
+
+### v1.3 — 2026-12-25
+
+- **إصلاح تثبيت نسخة Epic Games بعد تحديث اللعبة (v1.2.2):** أُعيد بناء حزمة Epic على ملفات اللعبة الجديدة، مع اختبار التثبيت والإزالة وتشغيل اللعبة.
+- **لانشر أفضل:** إذا حدّثت اللعبة مستقبلًا تظهر رسالة عربية واضحة («نسخة اللعبة أحدث من هذا التعريب — نزّل أحدث إصدار من التعريب») بدل الخطأ الإنجليزي.
+- نسخة Steam كما هي (تعمل مع تحديث اللعبة الحالي).
 
 ### v1.2 — 2026-12-25
 
